@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bloodthorn - Магический артефакт из Dota 2</title>
+    <link rel="stylesheet" href="/assets/css/styles.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">Bloodthorn</div>
+                <div class="nav-links">
+                    <a href="#about">О продукте</a>
+                    <a href="#features">Преимущества</a>
+                    <a href="#reviews">Отзывы</a>
+                    <a href="#contact">Контакты</a>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <h1>Bloodthorn</h1>
+            <p>Самый мощный артефакт из мира Dota 2 для настоящих героев. Подавите врагов и станьте непобедимым!</p>
+        </div>
+    </section>
+
+    <section id="about">
+        <div class="container">
+            <h2 class="section-title">О продукте</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>Bloodthorn — это легендарный артефакт из вселенной Dota 2, созданный древними магами для самых отважных героев. Этот уникальный предмет объединяет в себе силу укола шипами и энергию жизни, позволяя владельцу подавлять самых сильных противников.</p>
+                    <br>
+                    <p>Каждый Bloodthorn изготавливается вручную из редчайших материалов: крови драконов, шипов адских растений и кристаллов магической энергии. Только настоящие герои достойны владеть этой силой!</p>
+                </div>
+                <div class="about-image">
+                    <img src="/assets/images/bloodthorn.jpg" alt="Bloodthorn">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="features">
+        <div class="container">
+            <h2 class="section-title">Преимущества</h2>
+            <div class="features">
+                <div class="feature-card">
+                    <h3>⚡ Мгновенное подавление</h3>
+                    <p>Мгновенно отключает способности врага на 4 секунды, давая вам решающее преимущество в бою.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>⚔️ Увеличенный урон</h3>
+                    <p>Добавляет +10 к атаке и +100 к ее скорости, делая вас неуловимым в битве. По окончанию активной способности наносит дополнительный магический урон </p>
+                </div>
+                <div class="feature-card">
+                    <h3>🎯 Точность</h3>
+                    <p>При активации гарантирует 100% попадание по цели, даже если противник использует уклонение.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="reviews">
+        <div class="container">
+            <h2 class="section-title">Отзывы</h2>
+            <div class="reviews">
+                <div class="review-card">
+                    <p>"Бладторн полностью изменил мою игру! Теперь я не ничтожная тварь с кд кнопки 3 минуты, а мои эйдолоны начали хоть кого то убивать. Спасибо разработчикам!"</p>
+                    <div class="review-author">— Enigma, 8000 MMR</div>
+                </div>
+                <div class="review-card">
+                    <p>"Купил торн и сразу закончил Спиритов за 35. Они даже не поняли, что их убивает. Рекомендую!"</p>
+                    <div class="review-author">— Malrine, Про-игрок</div>
+                </div>
+                <div class="review-card">
+                    <p>"Лучший артефакт в Dota 2 истории. Второй спелл, бладторн и героя нет. Беру в каждом матче, маги сосать!!"</p>
+                    <div class="review-author">— Phantom Assassin, Hard Carry</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <div class="container">
+            <h2 class="section-title">Обратная связь</h2>
+            <div class="contact-form">
+                <form id="feedbackForm">
+                    <div class="form-group">
+                        <label for="name">Ваше имя:</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email:</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Сообщение:</label>
+                        <textarea id="message" name="message" required placeholder="Расскажите нам о ваших впечатлениях или задайте вопрос..."></textarea>
+                    </div>
+                    <button type="submit" class="submit-btn">Отправить</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p> Этот сайт создан для развлекательных целей.</p>
+            <p>Dota 2 является зарегистрированной торговой маркой Valve Co.</p>
+        </div>
+    </footer>
+
+    <script>
+        document.getElementById('feedbackForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Спасибо за ваше сообщение! Мы скоро свяжемся с вами.');
+            this.reset();
+        });
+    </script>
+</body>
+</html>
