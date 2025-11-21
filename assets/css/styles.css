@@ -56,7 +56,7 @@ nav {
 .hero {
     text-align: center;
     padding: 4rem 0;
-    /* background: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZc3LuLPjenoRfUgsZPh7LbaR1bvs2oeXcX7J7YWKvgZYwc_z_kB0e30SiA1mWbIaShNNrAb3qS-0jl8Nau89mXzI_ISYBi5DcPOMwYk8&s=10') center/cover no-repeat; */
+    background: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZc3LuLPjenoRfUgsZPh7LbaR1bvs2oeXcX7J7YWKvgZYwc_z_kB0e30SiA1mWbIaShNNrAb3qS-0jl8Nau89mXzI_ISYBi5DcPOMwYk8&s=10') center/cover no-repeat; 
     background-blend-mode: overlay;
     background-color: rgba(0, 0, 0, 0.7);
     margin-bottom: 3rem;
